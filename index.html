@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Il Capo - Pizzería en Trujui. Pizzas, empanadas y pedidos por WhatsApp.">
+  <title>Il Capo | Pizzería</title>
+  <style>
+    :root{--black:#080808;--gold:#d5a83a;--cream:#f3e6c5;--muted:#b9b09e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:#fff;font-family:Arial,Helvetica,sans-serif}
+    .wrap{max-width:1100px;margin:auto;padding:0 24px}
+    header{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden}
+    header:before{content:"";position:absolute;inset:0;background:
+      radial-gradient(circle at 75% 35%,rgba(213,168,58,.18),transparent 28%),
+      linear-gradient(120deg,#050505,#111 55%,#050505)}
+    .hero{position:relative;z-index:1;max-width:720px;padding:80px 0}
+    .brand{letter-spacing:7px;color:var(--gold);font-weight:800;font-size:18px}
+    h1{font-family:Georgia,serif;font-size:clamp(58px,10vw,112px);line-height:.86;margin:18px 0;color:var(--cream);text-transform:uppercase}
+    .tag{font-size:22px;color:#fff;max-width:560px;line-height:1.45}
+    .btn{display:inline-block;margin-top:28px;padding:16px 24px;border:1px solid var(--gold);color:#111;background:var(--gold);font-weight:800;text-decoration:none}
+    .btn.alt{background:transparent;color:var(--gold);margin-left:10px}
+    section{padding:90px 0;border-top:1px solid #252525}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:13px;font-weight:700}
+    h2{font-family:Georgia,serif;font-size:46px;margin:10px 0 24px;color:var(--cream)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{border:1px solid #2d2d2d;padding:28px;background:#0e0e0e}
+    .card h3{color:var(--gold);margin-top:0;font-family:Georgia,serif;font-size:25px}
+    .card p{color:var(--muted);line-height:1.6}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .contactbox{border:1px solid #2d2d2d;padding:30px}
+    a{color:var(--gold)}
+    footer{padding:35px 0;color:#777;border-top:1px solid #252525;font-size:13px}
+    @media(max-width:760px){.grid,.contact{grid-template-columns:1fr}header{min-height:82vh}.btn.alt{margin-left:0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <div class="brand">PIZZERÍA · TRUJUI</div>
+      <h1>IL<br>CAPO</h1>
+      <p class="tag">Pizza, empanadas y mucho sabor. Pedí fácil por WhatsApp y disfrutá en casa.</p>
+      <a class="btn" href="https://wa.me/541127341826">PEDIR POR WHATSAPP</a>
+      <a class="btn alt" href="#contacto">VER CONTACTO</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">El estilo Il Capo</div>
+    <h2>Hecho para pedir.<br>Hecho para disfrutar.</h2>
+    <div class="grid">
+      <div class="card"><h3>Pizzas</h3><p>Opciones para compartir, pedir en familia o darte el gusto.</p></div>
+      <div class="card"><h3>Empanadas</h3><p>Variedad de sabores para acompañar el pedido o armar tu propio combo.</p></div>
+      <div class="card"><h3>Delivery</h3><p>Pedidos por WhatsApp en Trujui y alrededores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="eyebrow">Contacto</div>
+    <h2>Hablemos.</h2>
+    <div class="contact">
+      <div class="contactbox">
+        <strong>WhatsApp</strong>
+        <p><a href="https://wa.me/541127341826">11 2734-1826</a></p>
+      </div>
+      <div class="contactbox">
+        <strong>Instagram</strong>
+        <p><a href="https://www.instagram.com/pizzeria.ilcapo/">@pizzeria.ilcapo</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Il Capo · Pizzería · <a href="privacidad.html">Política de privacidad</a></div>
+</footer>
+</body>
+</html>
